@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "太原理工大学 · 双校区数字孪生"
+message: "如果这个项目帮助了你的校园可视化、数字孪生或 Three.js 研究，请引用本项目。"
+type: software
+authors:
+  - name: "仇知若渴"
+    alias: "Qiu Zhiruoke"
+repository-code: "https://github.com/REPLACE_WITH_YOUR_USERNAME/tyut-twin-campus"
+abstract: >-
+  面向太原理工大学明向校区和迎西校区的 Three.js 交互式校园数字孪生项目。
+keywords:
+  - Three.js
+  - digital twin
+  - campus visualization
+  - Taiyuan University of Technology
+license: MIT
+

@@ -1,0 +1,23 @@
+[
+  {
+    "vehicle": "both",
+    "label": "车队",
+    "color": "cars-车队-color.webp",
+    "thumb": "cars-车队-thumb.webp",
+    "clay": "cars-车队-clay.webp"
+  },
+  {
+    "vehicle": "train",
+    "label": "火车头款",
+    "color": "cars-火车头款-color.webp",
+    "thumb": "cars-火车头款-thumb.webp",
+    "clay": "cars-火车头款-clay.webp"
+  },
+  {
+    "vehicle": "round",
+    "label": "圆头款",
+    "color": "cars-圆头款-color.webp",
+    "thumb": "cars-圆头款-thumb.webp",
+    "clay": "cars-圆头款-clay.webp"
+  }
+]

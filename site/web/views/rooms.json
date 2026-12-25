@@ -1,0 +1,37 @@
+[
+  {
+    "kind": "school",
+    "label": "教室",
+    "color": "rooms-教室-color.webp",
+    "thumb": "rooms-教室-thumb.webp",
+    "clay": "rooms-教室-clay.webp"
+  },
+  {
+    "kind": "school",
+    "label": "走廊",
+    "color": "rooms-走廊-color.webp",
+    "thumb": "rooms-走廊-thumb.webp",
+    "clay": "rooms-走廊-clay.webp"
+  },
+  {
+    "kind": "hall",
+    "label": "讲堂",
+    "color": "rooms-讲堂-color.webp",
+    "thumb": "rooms-讲堂-thumb.webp",
+    "clay": "rooms-讲堂-clay.webp"
+  },
+  {
+    "kind": "dining",
+    "label": "食堂",
+    "color": "rooms-食堂-color.webp",
+    "thumb": "rooms-食堂-thumb.webp",
+    "clay": "rooms-食堂-clay.webp"
+  },
+  {
+    "kind": "reading",
+    "label": "阅览室",
+    "color": "rooms-阅览室-color.webp",
+    "thumb": "rooms-阅览室-thumb.webp",
+    "clay": "rooms-阅览室-clay.webp"
+  }
+]

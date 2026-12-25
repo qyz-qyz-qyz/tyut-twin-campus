@@ -1,0 +1,50 @@
+[
+  {
+    "label": "清泽园总览",
+    "color": "yx-清泽园总览-color.webp",
+    "thumb": "yx-清泽园总览-thumb.webp",
+    "clay": "yx-清泽园总览-clay.webp"
+  },
+  {
+    "label": "机械馆",
+    "color": "yx-机械馆-color.webp",
+    "thumb": "yx-机械馆-thumb.webp",
+    "clay": "yx-机械馆-clay.webp"
+  },
+  {
+    "label": "图书馆",
+    "color": "yx-图书馆-color.webp",
+    "thumb": "yx-图书馆-thumb.webp",
+    "clay": "yx-图书馆-clay.webp"
+  },
+  {
+    "label": "百年学坛",
+    "color": "yx-百年学坛-color.webp",
+    "thumb": "yx-百年学坛-thumb.webp",
+    "clay": "yx-百年学坛-clay.webp"
+  },
+  {
+    "label": "南门",
+    "color": "yx-南门-color.webp",
+    "thumb": "yx-南门-thumb.webp",
+    "clay": "yx-南门-clay.webp"
+  },
+  {
+    "label": "体育场",
+    "color": "yx-体育场-color.webp",
+    "thumb": "yx-体育场-thumb.webp",
+    "clay": "yx-体育场-clay.webp"
+  },
+  {
+    "label": "全景",
+    "color": "yx-全景-color.webp",
+    "thumb": "yx-全景-thumb.webp",
+    "clay": "yx-全景-clay.webp"
+  },
+  {
+    "label": "正投影",
+    "color": "yx-正投影-color.webp",
+    "thumb": "yx-正投影-thumb.webp",
+    "clay": "yx-正投影-clay.webp"
+  }
+]

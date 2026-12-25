@@ -1,0 +1,699 @@
+{
+  "purpose": "Local website calibration references extracted from user-provided original footage.",
+  "generated_at": "2026-12-19T13:47:21+08:00",
+  "clips_indexed": 3,
+  "source_total_duration_s": 2409.307,
+  "source_resolution": [
+    3840,
+    2160
+  ],
+  "gps_fix_count": 0,
+  "gps_metadata_samples": 72207,
+  "note": "Frames support visual comparison only. They are not photogrammetrically registered, and do not establish surveyed coordinates or dimensions.",
+  "assets": [
+    {
+      "file": "mx-0216-0076.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218162519_0216_D.MP4",
+      "source_time_s": 76,
+      "source_timecode": "01:16",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "39030dfa0dfb49640fbd7ec1ee4cc0507f6e078c7b381ac0de4e813738632866",
+      "clip": "0216",
+      "place": "arena",
+      "camera": "体育馆",
+      "title": "体育馆折板立面",
+      "note": "银灰外壳、入口平台和玻璃幕墙",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-main-road.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218162519_0216_D.MP4",
+      "source_time_s": 261.74,
+      "source_timecode": "04:21",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "F9FCC1F68426FE3966CB2EC791A0BA01EFEB3A92F5238EB8FEF0A322AD2E2B97",
+      "place": "",
+      "camera": "",
+      "title": "教学区道路",
+      "note": "道路走向与沿街建筑",
+      "clip": "0216",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-0216-0364.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218162519_0216_D.MP4",
+      "source_time_s": 364,
+      "source_timecode": "06:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "7d4d9944054954fad910bf7a15c30769ca7373184fae4ecb93eca404d50da3fd",
+      "clip": "0216",
+      "place": "library",
+      "camera": "图书馆南广场",
+      "title": "图书馆南广场",
+      "note": "七开间入口及上部五列竖窗",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-campus-square.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218162519_0216_D.MP4",
+      "source_time_s": 366.44,
+      "source_timecode": "06:06",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "FD0A660E20D3EF90B69F157B38EE0DC90F607B5CE9ABD2594816DB40C33CCFF8",
+      "place": "library",
+      "camera": "图书馆南广场",
+      "title": "南广场入口",
+      "note": "广场、台阶与主楼",
+      "clip": "0216",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-academic-facade.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218164104_0217_D.MP4",
+      "source_time_s": 236.28,
+      "source_timecode": "03:56",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "B90923563EF6B6D9AA1826AE4E8DA2E5160781A1745F974BDBECE8F3311CC38B",
+      "place": "",
+      "camera": "",
+      "title": "教学楼立面",
+      "note": "窗组及外墙饰面，具体楼号待核",
+      "clip": "0217",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-academic-street.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218164104_0217_D.MP4",
+      "source_time_s": 303.78,
+      "source_timecode": "05:03",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "9C92E20C7FC3F51B12C231E12681598E69943F0EB4056709E26BA4A965A48B32",
+      "place": "",
+      "camera": "",
+      "title": "教学区街景",
+      "note": "铺装与路侧绿化",
+      "clip": "0217",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-0218-0220.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 220,
+      "source_timecode": "03:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "55b907b943d4778a72db520f8a1041bc585ae87fb73af7a115e92d42ad6fd05f",
+      "clip": "0218",
+      "place": "mxgate",
+      "camera": "门楼北面",
+      "title": "眀向庙与村记碑",
+      "note": "题额与《小南庄村记》",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0232.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 232,
+      "source_timecode": "03:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "eb2b7682d3a37fcde95f4db30f865ed7623fcf2c52c85cc7ca665fe0f0259075",
+      "clip": "0218",
+      "place": "mxgate",
+      "camera": "眀向庙",
+      "title": "眀向庙拱洞",
+      "note": "拱券、墙身与石材基座",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0244.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 244,
+      "source_timecode": "04:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "9a9248c3607df9afc6700b0b75117951e8d4ab8524cc245dc3669c01f5d6c914",
+      "clip": "0218",
+      "place": "mxgate",
+      "camera": "眀向庙",
+      "title": "眀向庙正立面",
+      "note": "三开间楼阁、十字形镂空花墙与灯笼",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0424.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 424,
+      "source_timecode": "07:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "05bd5d3c86a96b3bfa2a57da5a1316ea8990ba31af2de1f37bf8f1c9dc5e6fd6",
+      "clip": "0218",
+      "place": "stonebridge",
+      "camera": "湖东石桥",
+      "title": "石桥踏步",
+      "note": "两侧石栏和桥面高差",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0460.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 460,
+      "source_timecode": "07:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "a4b94c486f2355639220906299ccd418186714f7935bcd49dcb512be38f9abf1",
+      "clip": "0218",
+      "place": "eastpav",
+      "camera": "东岸六角亭",
+      "title": "东岸单檐亭",
+      "note": "彩绘斗拱和单层屋檐",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0472.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 472,
+      "source_timecode": "07:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "192df2ac7727905ae74260a42671af8d8f71b5ffe27ecd1b1dfd2aad4520a292",
+      "clip": "0218",
+      "place": "eastpav",
+      "camera": "东岸六角亭",
+      "title": "亭内仰视",
+      "note": "梁架、挂落与藻井",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0484.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 484,
+      "source_timecode": "08:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "d6acb37d81d7d2dabefc40e939fe2cc3ff935f5984c1c55f8946c91588863c9d",
+      "clip": "0218",
+      "place": "lake",
+      "camera": "明向湖",
+      "title": "东岸望明向湖",
+      "note": "湖面与对岸大讲堂",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0568.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 568,
+      "source_timecode": "09:28",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "f5d04a2dd47d3e2fe7ad8f47b5948e2b133451452c2005ba1935990c31a45e20",
+      "clip": "0218",
+      "place": "arch",
+      "camera": "大同坊",
+      "title": "大同坊与湖岸",
+      "note": "牌坊的石座、台阶与三间分布",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0580.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 580,
+      "source_timecode": "09:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "97ea58b0883d06fe675787475e5f61c064e264bd668423398688177c6011195e",
+      "clip": "0218",
+      "place": "arch",
+      "camera": "大同坊",
+      "title": "大同坊檐下",
+      "note": "彩画、额枋和匾额",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0604.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 604,
+      "source_timecode": "10:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "891f328374e9dfd1407e2257305883bd85656ca01f6f512d6fd855a9cc323ca1",
+      "clip": "0218",
+      "place": "hall",
+      "camera": "湖心对岸",
+      "title": "明向大讲堂",
+      "note": "中央重檐与两翼高差",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0628.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 628,
+      "source_timecode": "10:28",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "8d1f9906c20c94f553dd840a3254aa715652476b7c248d7660ba94cbdcd8d8e2",
+      "clip": "0218",
+      "place": "library",
+      "camera": "图书馆北立面",
+      "title": "图书馆北立面",
+      "note": "弧形阅览室与中央大拱窗",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0736.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 736,
+      "source_timecode": "12:16",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "f9242f1e80d24ae4094800c039d18380d2fe8d3439eb9856116f19a60b6847cc",
+      "clip": "0218",
+      "place": "westpav",
+      "camera": "西岸重檐亭",
+      "title": "西岸重檐亭",
+      "note": "六角攒尖顶与台基",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-pavilion-roof.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 746.5,
+      "source_timecode": "12:26",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "BAE9345E8F8AD19E569B4444CC59A4FF7409359C40FF998A1177F537525B50F3",
+      "place": "westpav",
+      "camera": "西岸重檐亭",
+      "title": "亭檐细部",
+      "note": "翼角与彩绘",
+      "clip": "0218",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-0218-0772.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 772,
+      "source_timecode": "12:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "a7afac9888ddb9edde025f9b26d0c1375391708c1b76d4a50e3cf25f57449a40",
+      "clip": "0218",
+      "place": "westpav",
+      "camera": "西岸重檐亭",
+      "title": "重檐亭梁架",
+      "note": "仰视六角形木构",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0796.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 796,
+      "source_timecode": "13:16",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "5e0308a5f5b3265c91df8ef3b8d5be54cac3a1bd7177894c9391c3f986ff5bfd",
+      "clip": "0218",
+      "place": "westpav",
+      "camera": "西岸重檐亭",
+      "title": "西岸亭前",
+      "note": "方灯与亭前小径",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0880.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 880,
+      "source_timecode": "14:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "2737b376e84138bd070db4046f46ca1a548c1f03b2f867a60ad0d56ea5b593b2",
+      "clip": "0218",
+      "place": "gallery",
+      "camera": "湖西游廊",
+      "title": "湖西游廊",
+      "note": "梁下格栅与通长靠背座椅",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-0892.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 892,
+      "source_timecode": "14:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "08e19244e02e4ff888b905923d5aa3fcbac5da38ab641658bce340c5da696d4d",
+      "clip": "0218",
+      "place": "gallery",
+      "camera": "湖西游廊",
+      "title": "廊中石桌",
+      "note": "石桌、方凳与木构",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-lakeside-corridor.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 959.78,
+      "source_timecode": "15:59",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "35D1977E08BA964BAEE71BC7453A4A160B6F3779397C5DD8D19C817A1323E2FF",
+      "place": "gallery",
+      "camera": "湖西游廊",
+      "title": "廊内巡拍",
+      "note": "木构和湖岸关系",
+      "clip": "0218",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-0218-1120.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 1120,
+      "source_timecode": "18:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "afe234fbd9fb45ec6cc95d0096c550e62548f119553f60b662dd9ed17a27966a",
+      "clip": "0218",
+      "place": "hall",
+      "camera": "明向大讲堂",
+      "title": "侧殿近景",
+      "note": "廊下立柱和砖石台基",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0218-1144.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 1144,
+      "source_timecode": "19:04",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "bf3c59e0ca7c80d947c95527d10c402dedc0d7fb28845d06dd5929b9941ff025",
+      "clip": "0218",
+      "place": "promenade",
+      "camera": "滨水步道",
+      "title": "滨水步道",
+      "note": "上层白石栏板、下层灰石栏板",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-pavilion-front.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍/明向原片/DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 1173.07,
+      "source_timecode": "19:33",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "3CDAD0A8BB867AF878B9307220A7A7E08DD9700A8A2181CA5AEA0106E446CC62",
+      "place": "gallery",
+      "camera": "湖西游廊",
+      "title": "湖西游廊外侧",
+      "note": "青砖驳岸、分段廊顶与下岸石阶",
+      "clip": "0218",
+      "match": "局部参考"
+    },
+    {
+      "file": "mx-0218-1192.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261218170036_0218_D.MP4",
+      "source_time_s": 1192,
+      "source_timecode": "19:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "88d08a9e8bbcd62332a1e57071a0d61af9e6c5003238ac44bf9bd6e4e9304365",
+      "clip": "0218",
+      "place": "promenade",
+      "camera": "滨水步道",
+      "title": "游廊下的石阶",
+      "note": "栏板、石阶和青砖驳岸",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0076.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 76,
+      "source_timecode": "01:16",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "c94e8422528b91c283154d6c922dbf73ff000d941b0a969d6bad4a5777d72cc1",
+      "clip": "0220",
+      "place": "",
+      "camera": "",
+      "title": "明泽苑宿舍街景",
+      "note": "宿舍入口与楼间距，具体观察点待核",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0136.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 136,
+      "source_timecode": "02:16",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "37a0ce09638a8fa25e58ba6bc0dfcc6a3828a2f03b4be86a08aaf275f7a3e3e6",
+      "clip": "0220",
+      "place": "",
+      "camera": "",
+      "title": "宿舍区行道树",
+      "note": "黄色中线、白色边线和铺砖人行道",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0148.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 148,
+      "source_timecode": "02:28",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "6bc0b0a281acc559f4808a50aab652d3c3137ae2075cb509a07375a50b29292a",
+      "clip": "0220",
+      "place": "",
+      "camera": "",
+      "title": "教学区路口",
+      "note": "方向箭头、过街线和路缘排水口",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0232.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 232,
+      "source_timecode": "03:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "4b7ebf33333c2f151ed3e34c43c7e4194afeed0aa0d6c5b54a22f9111e9d5702",
+      "clip": "0220",
+      "place": "easttrack",
+      "camera": "东田径场",
+      "title": "田径场北侧",
+      "note": "教学楼与跑道的位置关系",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0328.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 328,
+      "source_timecode": "05:28",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "c978aee78adf11c7480729f75a18e3d48f2d05607d1821182356de8adf2daf9a",
+      "clip": "0220",
+      "place": "easttrack",
+      "camera": "东田径场",
+      "title": "田径场看台",
+      "note": "红色顶棚与多色看台座席",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0412.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 412,
+      "source_timecode": "06:52",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "e1d95bd81c0ddfd0bdefee7109700493b348cb8d512cfd90e5e0feb96673dee3",
+      "clip": "0220",
+      "place": "easttrack",
+      "camera": "东田径场",
+      "title": "运动场入口",
+      "note": "跑道外圈与教学区路面的连接",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0520.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 520,
+      "source_timecode": "08:40",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "e67820504bf6cdbdb72ce04e21fb8103832cbace4d964332c5e7ce56b84cd317",
+      "clip": "0220",
+      "place": "east",
+      "camera": "东门大道",
+      "title": "东门向西",
+      "note": "中央绿化带、白色虚线和黄色路边线",
+      "match": "外观核对"
+    },
+    {
+      "file": "mx-0220-0558.jpg",
+      "width": 1920,
+      "height": 1080,
+      "source_video": "实地补拍\\明向原片\\DJI_20261219114309_0220_D.MP4",
+      "source_time_s": 558,
+      "source_timecode": "09:18",
+      "source_resolution": [
+        3840,
+        2160
+      ],
+      "sha256": "56c925f7e593b087ec81faff5e36331090457f3af86fbc73583d0b22d2691dcd",
+      "clip": "0220",
+      "place": "",
+      "camera": "正投影",
+      "title": "东门导览牌",
+      "note": "道路与楼宇相对位置的补充依据",
+      "match": "外观核对"
+    }
+  ]
+}

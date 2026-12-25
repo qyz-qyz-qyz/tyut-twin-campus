@@ -1,0 +1,158 @@
+/* The entry occupies the campus header, leaving the map and walking controls alone. */
+#review-open{background:var(--brand);color:#fff;padding:0 13px;gap:7px;width:auto;height:38px;line-height:1}
+#review-open:hover{background:#1065ba}
+#review-open strong{font-weight:600}
+#review-open svg{width:18px}
+@media(min-width:1081px) and (max-width:1199px){#top .actions{gap:4px}#top .actions button{padding:0 6px}#top #compare-button span{display:none}}
+@media(min-width:941px) and (max-width:1080px){#top .actions button:not(#review-open) span{display:none}#top .actions{gap:4px}}
+@media(min-width:701px) and (max-width:940px){
+ #top .actions{gap:3px}#review-open{padding:0 9px;height:35px}#top .brand{gap:6px}
+ #top .brand strong{font-size:20px}#top .brand small{font-size:6.3px}
+ #top .brand img{width:36px;height:36px}#top #tabs{gap:4px}#top #tabs button{font-size:15px;padding:0 6px}
+}
+@media(min-width:701px) and (max-width:756px){#review-open svg{display:none}#top .site-id{gap:3px}}
+@media(max-width:700px) and (min-height:561px),(max-width:479px){
+ #top #review-open{position:absolute;bottom:4px;left:184px;height:34px;gap:4px;padding:0 9px;font-size:13px}
+ #top #review-open span{display:inline}
+}
+@media(max-width:405px){
+ #top #review-open span{display:none}
+}
+@media(max-width:379px){
+ #top #tabs{gap:2px;left:8px}#top #tabs button{padding:0 5px;font-size:13px}
+ #top #review-open{left:141px;padding:0 6px;font-size:13px;gap:3px}
+ #top #review-open svg{width:15px}#top .creator-mark{font-size:13px;right:9px}
+ #top .creator-mark svg{width:16px;height:16px}
+}
+@media(min-width:480px) and (max-width:700px) and (max-height:560px){
+ #top .actions{gap:1px}#top .actions button:not(#review-open){width:32px}
+ #top #review-open{height:34px;padding:0 7px;font-size:13px;gap:4px}
+ #top #tabs button{padding:0 5px}#top .site-id{gap:4px}
+}
+@media(min-width:480px) and (max-width:529px) and (max-height:560px),(min-width:600px) and (max-width:644px) and (max-height:560px){
+ #top #review-open svg{display:none}#top .creator-mark{font-size:13px}#top .creator-mark svg{width:15px}
+}
+
+/* A single empty, device-local intake dialog, shared by the two campuses. */
+#review{--ri-text:#163650;--ri-meta:#536a7d;width:604px;max-width:calc(100vw - 24px);max-height:calc(100dvh - 40px);border:0;padding:0;border-radius:14px;background:#fff;color:var(--ri-text);overflow:hidden;text-align:left;box-shadow:0 22px 80px #081e385c}
+#review[open]{display:flex;flex-direction:column}
+#review::backdrop{background:#09203987;backdrop-filter:blur(3px)}
+#review :is(h2,p,ul){margin:0}
+#review :is(button,input,select){font-family:inherit}
+#review button{min-height:38px;border-radius:7px;padding:0 12px;line-height:1.4;font-size:14px;font-weight:550}
+#review button:hover:not(:disabled){background:#eaf2fb;color:#074683}
+#review :is(input,select,button):focus-visible{outline:3px solid #3384ce;outline-offset:1px}
+#review small{font-size:12px;color:var(--ri-meta);font-weight:400}
+#review .ri-head,#review .ri-tabs,#review .ri-row,#review .ri-foot,#review .ri-foot>div,#review .ri-foot p,#ri-files li,#review .ri-result,#review .ri-confirm{display:flex;align-items:center}
+#review .ri-head{padding:20px 24px 6px;gap:11px;flex-shrink:0}
+.ri-title-icon{width:37px;height:37px;display:grid;place-items:center;border-radius:10px;color:#0f4e90;background:#e8f2ff}
+.ri-title-icon svg{width:22px;height:22px}
+#review h2{font-size:21px;line-height:1.36;font-weight:700;letter-spacing:.5px}
+.ri-version{color:#506a80;font:500 12px/1.4 "Segoe UI",sans-serif;padding:2px 6px;border-radius:4px;background:#edf2f6}
+#review .ri-head button{margin-left:auto;min-height:38px;width:38px;padding:0;color:#4d687d}
+#review .ri-tabs{border-bottom:1px solid var(--line);gap:29px;padding:0 26px;flex-shrink:0}
+#review .ri-tabs button{font-size:14px;min-height:48px;color:#53697d;position:relative;border-radius:0;padding:0 1px;gap:5px}
+#review .ri-tabs button:hover:not(:disabled){background:none}
+#review .ri-tabs button[aria-pressed=true]{color:#0b4c98;font-weight:700}
+#review .ri-tabs button[aria-pressed=true]::after{content:"";position:absolute;bottom:-1px;left:0;right:0;height:3px;border-radius:3px 3px 0 0;background:#0f61ba}
+#ri-count{font-size:12px;font-variant-numeric:tabular-nums}
+#ri-body{padding:22px 26px 24px;min-height:0;overscroll-behavior:contain}
+.ri-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:17px 18px}
+.ri-wide{grid-column:1/-1}
+#review .ri-fields label{display:block;min-width:0;color:#29465e;font-size:13px;font-weight:600}
+#review .ri-fields label small{margin-left:4px}
+#review :is(select,input[type=text],input[type=search]){width:100%;height:44px;border-radius:7px;border:1px solid #c8d5e0;appearance:none;background:white;color:#132f46;min-width:0;padding:0 12px;margin-top:7px;font-size:14px;font-weight:400;display:block;line-height:1.4;text-overflow:ellipsis}
+#review input::placeholder,#review #ri-grade:invalid{color:#687d8f;opacity:1}
+#review #ri-grade{appearance:auto;cursor:pointer}
+#review #ri-grade option{color:#132f46}
+#review #ri-drop{width:100%;min-height:146px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;margin-top:21px;border:1.5px dashed #91b3d8;border-radius:10px;background:#f4f8fd;color:#10569b;white-space:normal;padding:16px}
+#review #ri-drop.ri-over,#review #ri-drop:hover:not(:disabled){background:#eaf4ff;border-color:#075aad}
+#ri-drop strong{font-size:15px;font-weight:650}
+#ri-drop strong span{color:#485e74;font-weight:400}
+#ri-drop svg{height:33px;width:33px;margin-bottom:5px;stroke-width:1.6}
+#review .ri-foot{border-top:1px solid #e2e9ef;gap:8px;justify-content:space-between;flex-shrink:0;padding:15px 24px 17px}
+#review .ri-foot p{gap:6px;font-size:12px;color:#536a7d;line-height:1.5}
+.ri-foot p svg{color:#466885;width:15px;height:15px}
+.ri-foot>div{gap:7px}
+#review #ri-save{background:var(--brand);color:#fff;height:41px;padding:0 21px}
+#review #ri-save:disabled{background:#e2ebf3;color:#4d667c;opacity:1;cursor:not-allowed}
+#review #ri-save:hover:not(:disabled){background:#0b66b9;color:#fff}
+#review #ri-queue{margin-top:14px}
+#review .ri-row{justify-content:space-between;gap:7px;font-size:13px}
+#review #ri-body button:not(#ri-drop){min-height:38px;font-size:13px;color:var(--brand);padding:0 7px}
+#review #ri-files{padding:0;list-style:none}
+#ri-files li,#review .ri-result,#review .ri-confirm{gap:9px;border-top:1px solid #e5eaf0;padding:6px 0;overflow-wrap:anywhere}
+#ri-files span,#review .ri-result>div,#review .ri-confirm span{flex:1;min-width:0}
+#review .ri-result>div{padding:6px 0}
+#review .ri-result p,#review .ri-empty p{color:var(--ri-meta);font-size:13px;margin-top:5px}
+#review #ri-body :is(.ri-confirm,.ri-result) button:last-child{color:#a72929}
+#review .ri-empty{padding:48px 0;text-align:center}
+#review .ri-empty b{font-size:17px}
+#review .ri-empty button{margin-top:15px}
+#ri-library{min-height:230px}
+#ri-find{display:block;position:relative;margin:0 0 13px}
+#ri-find svg{position:absolute;top:13px;left:12px;color:var(--ri-meta)}
+#review #ri-query{padding-left:39px;margin:0}
+#review #ri-error,#review #ri-status{font-size:13px;margin-top:12px;line-height:1.65;border-radius:7px;padding:10px 13px;overflow-wrap:anywhere}
+#review #ri-error{color:#8c3a14;background:#fff1e1}
+#review #ri-status{color:#125d4b;background:#ebf7f2}
+@media(max-width:565px){
+ #review{max-height:calc(100dvh - 24px);max-width:calc(100% - 20px);border-radius:12px}
+ #review .ri-head{padding:13px 14px 2px 17px;gap:9px}
+ #review h2{font-size:18px}
+ .ri-title-icon{width:32px;height:32px}
+ .ri-title-icon svg{width:19px;height:19px}
+ #review .ri-tabs{padding:0 18px;gap:25px}
+ #review .ri-tabs button{min-height:44px}
+ #ri-body{padding:16px 17px 17px}
+ .ri-fields{gap:13px 10px}
+ #review :is(select,input[type=text],input[type=search]){font-size:14px;height:43px;padding:0 8px;margin-top:6px}
+ #review .ri-fields label small{font-size:11px;margin:0}
+ #review #ri-drop{min-height:128px;margin-top:16px;padding:14px 10px}
+ #ri-drop strong span{display:none}
+ #ri-drop svg{width:28px;height:28px;margin-bottom:1px}
+ #review .ri-foot{display:grid;padding:12px 17px 16px;grid-template-columns:minmax(0,1fr);gap:9px}
+ #review .ri-foot>div{justify-content:flex-end;gap:10px}
+ #review .ri-foot button{height:43px}
+ #review #ri-cancel{background:#f1f5f8}
+ #review #ri-save{height:43px;flex:1}
+ #review #ri-cancel{min-width:80px}
+ #review .ri-result,#review .ri-confirm{flex-wrap:wrap;gap:2px}
+ #review .ri-result>div,#review .ri-confirm span{flex-basis:100%}
+ #review .ri-result button:first-of-type,#review .ri-confirm button:first-of-type{margin-left:auto}
+ #review .ri-foot p{font-size:12px}
+}
+@media(max-width:365px){
+ #review .ri-fields{grid-template-columns:minmax(0,1fr);gap:9px}
+ #ri-body{padding:12px 14px}
+ #review :is(select,input[type=text]){height:39px;margin-top:4px}
+ #review #ri-drop{min-height:98px;margin-top:12px;padding:9px 5px;gap:3px}
+ #review #ri-drop svg{width:22px;height:22px}
+ #review .ri-foot{padding:9px 14px 12px}
+}
+@media(max-height:560px){
+ #review{max-height:calc(100dvh - 12px)}
+ #review .ri-head{padding:5px 13px 0 16px}
+ #review h2{font-size:17px}
+ #review .ri-title-icon{width:30px;height:30px}
+ #review .ri-tabs{padding:0 17px}
+ #review .ri-tabs button{min-height:37px}
+ #ri-body{padding:12px 17px}
+ #review .ri-foot{padding:7px 16px}
+ #review #ri-drop{min-height:99px;margin-top:11px;padding:10px}
+ .ri-fields{gap:10px}
+}
+@media(max-height:460px) and (min-width:566px){
+ #ri-form{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px;align-items:stretch}
+ #review #ri-drop{margin:0;padding:7px;min-height:0}
+ #ri-drop strong span{display:none}
+ #review #ri-queue{grid-column:1/-1;margin:0}
+}
+@media(max-height:400px) and (max-width:565px){
+ #review .ri-foot{display:flex;justify-content:space-between;padding:6px 10px}
+ #review .ri-foot p{font-size:11px;max-width:40%}
+ #review .ri-foot p svg{display:none}
+ #review #ri-cancel,#review #ri-save{min-width:0;height:37px;padding:0 10px}
+ #review .ri-head{padding-top:2px}
+ #review .ri-tabs button{min-height:34px}
+}

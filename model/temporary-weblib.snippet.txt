@@ -1,0 +1,29 @@
+def supplement_libraries():
+    import json
+    index=json.loads((ROOT/'generated'/'libraries'/'index.json').read_text('utf8'))
+    records=[]
+    folder=ROOT/'渲染'/'室内示意'
+    for site in ('mx','yx'):
+        for meta in index[site]:
+            label=meta['plate']
+            rec={'site':site,'kind':'library','library':True,'level':meta['number'],'label':label}
+            for key,suffix in [('color',''),('clay','·白模')]:
+                src=folder/(label+suffix+'.png')
+                dest=OUT/f'libraries-{site}-{meta["number"]}f-{key}.webp'
+                if not src.is_file():raise FileNotFoundError(src)
+                if not dest.is_file() or dest.stat().st_mtime_ns<src.stat().st_mtime_ns:
+                    with Image.open(src) as im:
+                        if im.size!=(3840,2160):raise ValueError((src,im.size))
+                        view=im.convert('RGB')
+                        view.thumbnail((2048,1152),Image.Resampling.LANCZOS)
+                        view.save(dest,quality=94,method=5)
+                        if key=='color':
+                            view.thumbnail((384,216),Image.Resampling.LANCZOS)
+                            thumb=OUT/f'libraries-{site}-{meta["number"]}f-thumb.webp'
+                            view.save(thumb,quality=88,method=5)
+                rec[key]=dest.name
+                if key=='color':rec['thumb']=f'libraries-{site}-{meta["number"]}f-thumb.webp'
+            records.append(rec)
+    (OUT/'libraries.json').write_text(json.dumps(records,ensure_ascii=False,indent=2),'utf8')
+    print('library floor views',len(records),'4K pairs',flush=True)
+

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.work/
+
+# Node
+node_modules/
+npm-debug.log*
+.playwright/
+
+# Blender
+*.blend1
+*.blend2
+*.autosave
+
+# Local outputs and private source material
+output/
+渲染/
+refs/raw/
+*.mp4
+*.m4a
+*.mov
+*.zip
+*.7z
+*.rar
+*.tmp
+*.log
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

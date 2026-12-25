@@ -1,0 +1,102 @@
+[
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 1,
+    "label": "明向馆1F",
+    "color": "libraries-mx-1f-color.webp",
+    "thumb": "libraries-mx-1f-thumb.webp",
+    "clay": "libraries-mx-1f-clay.webp"
+  },
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 2,
+    "label": "明向馆2F",
+    "color": "libraries-mx-2f-color.webp",
+    "thumb": "libraries-mx-2f-thumb.webp",
+    "clay": "libraries-mx-2f-clay.webp"
+  },
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 3,
+    "label": "明向馆3F",
+    "color": "libraries-mx-3f-color.webp",
+    "thumb": "libraries-mx-3f-thumb.webp",
+    "clay": "libraries-mx-3f-clay.webp"
+  },
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 4,
+    "label": "明向馆4F",
+    "color": "libraries-mx-4f-color.webp",
+    "thumb": "libraries-mx-4f-thumb.webp",
+    "clay": "libraries-mx-4f-clay.webp"
+  },
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 5,
+    "label": "明向馆5F",
+    "color": "libraries-mx-5f-color.webp",
+    "thumb": "libraries-mx-5f-thumb.webp",
+    "clay": "libraries-mx-5f-clay.webp"
+  },
+  {
+    "site": "mx",
+    "kind": "library",
+    "library": true,
+    "level": 6,
+    "label": "明向馆6F",
+    "color": "libraries-mx-6f-color.webp",
+    "thumb": "libraries-mx-6f-thumb.webp",
+    "clay": "libraries-mx-6f-clay.webp"
+  },
+  {
+    "site": "yx",
+    "kind": "library",
+    "library": true,
+    "level": 1,
+    "label": "迎西馆1F",
+    "color": "libraries-yx-1f-color.webp",
+    "thumb": "libraries-yx-1f-thumb.webp",
+    "clay": "libraries-yx-1f-clay.webp"
+  },
+  {
+    "site": "yx",
+    "kind": "library",
+    "library": true,
+    "level": 2,
+    "label": "迎西馆2F",
+    "color": "libraries-yx-2f-color.webp",
+    "thumb": "libraries-yx-2f-thumb.webp",
+    "clay": "libraries-yx-2f-clay.webp"
+  },
+  {
+    "site": "yx",
+    "kind": "library",
+    "library": true,
+    "level": 3,
+    "label": "迎西馆3F",
+    "color": "libraries-yx-3f-color.webp",
+    "thumb": "libraries-yx-3f-thumb.webp",
+    "clay": "libraries-yx-3f-clay.webp"
+  },
+  {
+    "site": "yx",
+    "kind": "library",
+    "library": true,
+    "level": 4,
+    "label": "迎西馆4F",
+    "color": "libraries-yx-4f-color.webp",
+    "thumb": "libraries-yx-4f-thumb.webp",
+    "clay": "libraries-yx-4f-clay.webp"
+  }
+]

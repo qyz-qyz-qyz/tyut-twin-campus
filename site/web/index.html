@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8fbff">
+  <meta name="author" content="仇知若渴">
+  <title>太原理工大学 · 双校区数字孪生</title>
+  <link rel="icon" href="./views/seal.png">
+  <link rel="stylesheet" href="./app.css?v=signature1">
+  <link rel="stylesheet" href="./roam.css">
+  <link rel="stylesheet" href="./review-import.css?v=1.1">
+  <script defer src="./vendor/lucide.min.js"></script>
+  <script type="module" src="./app.js?v=1.1"></script>
+</head>
+<body>
+<header id="top">
+  <div class="site-id">
+    <a class="brand" href="./" aria-label="太原理工大学双校区数字孪生首页"><img src="views/seal.png" alt="" width="44" height="44"><div><strong>太原理工大学</strong><small>TAIYUAN UNIVERSITY OF TECHNOLOGY</small></div><span>校园数字孪生</span></a>
+    <span class="creator-mark" title="网站创作者">《仇知若渴》<svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+      <rect x="1" y="1" width="22" height="22" rx="3" fill="#b63d30"/>
+      <path d="M8.2 5Q7.4 9.5 4.2 12M6.7 10v9M10 9h7.3l-.8 8.2c-.1 1.7 2.8 1.6 3.1-.6M13.1 5.1c0 7.3-.4 10.5-3.6 13.4" stroke="white" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg></span>
+  </div>
+  <nav id="tabs" aria-label="切换校区">
+    <button id="campus-tab-mx" data-code="mx" aria-pressed="true">明向校区</button>
+    <button id="campus-tab-yx" data-code="yx" aria-pressed="false">迎西校区</button>
+  </nav>
+  <div class="actions">
+    <button id="review-open" aria-label="期末复习" title="期末复习" aria-haspopup="dialog"><i data-lucide="book-open"></i><strong><span>期末</span>复习</strong></button>
+    <button id="bus-button" title="小白龙" aria-label="小白龙乘车点" aria-haspopup="dialog"><i data-lucide="bus-front"></i><span>小白龙</span></button>
+    <button id="field-button" title="实拍档案" aria-label="实拍档案"><i data-lucide="camera"></i><span>实拍档案</span></button>
+    <button id="compare-button" title="渲染对照" aria-label="渲染对照"><i data-lucide="columns-2"></i><span>渲染对照</span></button>
+    <button id="help-button" title="资料与说明" aria-label="资料与说明"><i data-lucide="info"></i></button>
+  </div>
+</header>
+<main id="stage">
+  <img id="poster" alt="校园本机渲染图" src="views/mx-湖畔总览-color.webp">
+  <canvas id="scene" tabindex="0" aria-label="三维校园"></canvas>
+  <div id="marker-layer"></div>
+  <section id="search-block" class="top-left" aria-label="查找地点">
+    <div class="search-line tool">
+      <button id="explore" title="校区地标" aria-label="校区地标" aria-expanded="false"><i data-lucide="list"></i></button>
+      <input type="search" id="search" placeholder="搜索明向校区" aria-label="搜索校区地标" autocomplete="off" aria-controls="search-results">
+      <button id="search-close" title="清空搜索" aria-label="清空搜索" hidden><i data-lucide="x"></i></button>
+      <button id="find" title="搜索" aria-label="搜索"><i data-lucide="search"></i></button>
+    </div>
+    <div id="search-results" class="tool pop" hidden>
+      <div class="heading"><b id="campus-title">明向校区</b><span id="detail-count"></span></div>
+      <div id="tag-list" class="scroll"></div>
+    </div>
+  </section>
+  <div class="modes tool" id="mode-panel" aria-label="三维材质">
+    <button id="material" aria-pressed="true"><i data-lucide="box"></i>材质</button>
+    <button id="clay" aria-pressed="false"><i data-lucide="cuboid"></i>白模</button>
+    <span class="divider"></span>
+    <button id="environment" title="天气与时间" aria-label="天气与时间" aria-expanded="false" aria-controls="settings"><i data-lucide="sun"></i><span>15:30</span></button>
+    <button id="walk" title="进入漫游" aria-pressed="false" aria-label="进入漫游"><i data-lucide="footprints"></i><span>漫游</span></button>
+  </div>
+  <aside id="tools" aria-label="三维工具栏">
+    <button id="north" class="compass" title="朝向正北" aria-label="朝向正北"><span>N</span><i></i></button>
+    <div class="tool stack">
+      <button id="home" title="回到总览" aria-label="回到总览"><i data-lucide="house"></i></button>
+      <button id="zoom-in" title="放大" aria-label="放大"><i data-lucide="plus"></i></button>
+      <button id="zoom-out" title="缩小" aria-label="缩小"><i data-lucide="minus"></i></button>
+    </div>
+    <div class="tool stack">
+      <button id="pin-button" title="地标标签" aria-label="地标标签" aria-pressed="true"><i data-lucide="map-pin"></i></button>
+      <button id="layers" title="图层与环境" aria-label="图层与环境" aria-expanded="false"><i data-lucide="layers"></i></button>
+      <button id="map-button" title="平面地图" aria-label="平面地图"><i data-lucide="map"></i></button>
+      <button id="fullscreen" title="全屏" aria-label="全屏"><i data-lucide="maximize"></i></button>
+    </div>
+  </aside>
+  <section class="tool pop" id="settings" hidden>
+    <div class="heading"><b>天气与时间</b><button data-close="settings" aria-label="关闭图层与环境"><i data-lucide="x"></i></button></div>
+    <div id="weather" aria-label="模拟天气"></div>
+    <div class="sun">
+      <div><label for="day-slider"><i data-lucide="clock-3"></i>模拟时间</label><output for="day-slider" id="day-value">15:30</output></div>
+      <input type="range" id="day-slider" min="0" max="1439" step="1" value="930" aria-valuetext="15:30">
+      <div class="ends"><small>00:00</small><small>12:00</small><small>23:59</small></div>
+      <div id="moments" aria-label="时段">
+        <button data-minute="398" title="06:38"><i data-lucide="sunrise"></i>清晨</button>
+        <button data-minute="735" title="12:15"><i data-lucide="sun"></i>正午</button>
+        <button data-minute="1080" title="18:00"><i data-lucide="sunset"></i>傍晚</button>
+        <button data-minute="1275" title="21:15"><i data-lucide="moon"></i>夜晚</button>
+      </div>
+    </div>
+    <div class="heading layer-heading"><b>场景图层</b><button id="reset-weather" title="还原天气与时间" aria-label="还原天气与时间"><i data-lucide="rotate-ccw"></i></button></div>
+    <div id="switches"></div>
+  </section>
+  <section id="walk-hud" aria-label="漫游控制" hidden>
+    <div id="location-bar"><i data-lucide="map-pin"></i><b id="area-name"></b><span id="travel-mode"></span></div>
+    <button id="radar" title="平面地图" aria-label="展开跟随地图"><canvas id="radar-canvas" width="384" height="384"></canvas><b>N</b></button>
+    <div class="tool" id="walk-actions">
+      <button id="hail" title="小白龙" aria-label="小白龙" aria-pressed="false"><i data-lucide="bus-front"></i></button>
+      <button id="capture" title="拍照" aria-label="拍照"><i data-lucide="aperture"></i></button>
+      <button id="sound" title="校园声音" aria-label="校园声音" aria-pressed="false"><i data-lucide="volume-x"></i></button>
+      <button id="rear" title="回看" aria-label="回看" aria-pressed="false"><i data-lucide="rotate-ccw"></i></button>
+      <button id="jump" title="跳跃" aria-label="跳跃"><i data-lucide="arrow-up-from-line"></i></button>
+      <button id="brake" title="刹车" aria-label="刹车" hidden><i data-lucide="octagon-pause"></i></button>
+      <button id="chase" title="保安追逐挑战" aria-label="保安追逐挑战" aria-pressed="false" hidden><i data-lucide="shield"></i></button>
+    </div>
+    <div id="encounter" hidden><i data-lucide="shield"></i><span id="guard-distance"></span><b id="remaining"></b><button id="cancel-chase" title="结束挑战" aria-label="结束挑战"><i data-lucide="x"></i></button></div>
+    <button class="primary" id="interact" aria-label="地点互动" hidden><i data-lucide="door-open"></i><span></span></button>
+    <div class="tool" id="walk-panel">
+      <button id="follow" aria-pressed="true" title="第三人称"><i data-lucide="person-standing"></i>跟随</button>
+      <button id="eyes" aria-pressed="false" title="第一人称"><i data-lucide="eye"></i>第一人称</button>
+      <span class="divider"></span>
+      <button id="sprint" aria-pressed="false" title="跑步"><i data-lucide="fast-forward"></i><span>跑步</span></button>
+      <button id="floor-switch" title="馆藏楼层与导览" aria-haspopup="dialog" hidden><i data-lucide="layers-2"></i><span>楼层导览</span></button>
+      <button id="ride" aria-pressed="false" title="电动车"><i data-lucide="bike"></i><span>骑车</span></button>
+      <button id="outside" title="回到室外" hidden><i data-lucide="door-open"></i><span>室外</span></button>
+      <button id="leave" title="退出漫游" aria-label="退出漫游"><i data-lucide="log-out"></i></button>
+    </div>
+    <div id="stick" aria-label="移动摇杆" role="group">
+      <i data-lucide="chevron-up"></i><i data-lucide="chevron-down"></i><i data-lucide="chevron-left"></i><i data-lucide="chevron-right"></i>
+      <span></span>
+    </div>
+  </section>
+  <aside id="detail" class="tool pop" hidden>
+    <button data-close="detail" class="x" aria-label="关闭地标资料"><i data-lucide="x"></i></button>
+    <img id="detail-photo" alt="">
+    <article>
+      <small id="detail-subtitle"></small>
+      <h2 id="detail-name"></h2>
+      <p id="detail-label"></p><p id="detail-fact"></p>
+      <div class="row"><button id="enter-room" class="primary" hidden><i data-lucide="door-open"></i>进入</button><button id="detail-field" class="primary"><i data-lucide="camera"></i>实拍</button><button id="detail-render"><i data-lucide="columns-2"></i>渲染</button><a id="citation-link" target="_blank" rel="noopener noreferrer">来源<i data-lucide="arrow-up-right"></i></a></div>
+    </article>
+  </aside>
+  <button class="tool" id="map-mini" aria-label="展开校区平面图" title="展开校区平面图">
+    <canvas id="minimap"></canvas><span><i data-lucide="expand"></i></span>
+  </button>
+  <section id="views" aria-label="机位浏览">
+    <div class="view-head"><div><i data-lucide="scan-line"></i><b id="scene-name">湖畔总览</b><span id="shot-n"></span></div>
+      <button id="fold" title="收起视角" aria-label="收起视角" aria-expanded="true"><i data-lucide="chevron-down"></i></button>
+    </div>
+    <div class="view-body">
+      <button id="prev" aria-label="前一组机位"><i data-lucide="chevron-left"></i></button>
+      <div id="preset-list"></div>
+      <button id="next" aria-label="后一组机位"><i data-lucide="chevron-right"></i></button>
+    </div>
+  </section>
+  <div class="footnote"><span>位置与尺度为估算</span><i></i><span id="where"></span></div>
+  <div id="loading" role="status"><span></span><b id="load-caption">载入校园</b></div>
+  <div id="fallback" hidden><i data-lucide="image"></i><span>本机渲染</span><button id="retry">重试三维</button></div>
+  <div id="toast" role="status" hidden></div>
+</main>
+<dialog id="bus-stop" aria-label="小白龙">
+  <div class="dialog-head"><div><h2>小白龙</h2><small id="bus-location">明向校区 · 模拟线路</small></div><button data-dismiss aria-label="关闭小白龙"><i data-lucide="x"></i></button></div>
+  <div class="bus-picker">
+    <button id="train-stop"><img src="views/cars-火车头款-thumb.webp" width="128" height="72" alt=""><span>火车头款</span><i data-lucide="chevron-right"></i></button>
+    <button id="round-stop"><img src="views/cars-圆头款-thumb.webp" width="128" height="72" alt=""><span>圆头款</span><i data-lucide="chevron-right"></i></button>
+  </div>
+  <button id="bus-pairs"><i data-lucide="columns-2"></i>车队渲染对照</button>
+</dialog>
+<dialog id="snapshot" aria-label="校园留影">
+  <div class="dialog-head"><div><h2>校园留影</h2><small id="photo-info"></small></div><button data-dismiss aria-label="关闭留影"><i data-lucide="x"></i></button></div>
+  <img id="photo-preview" alt="当前漫游机位">
+  <div class="photo-actions"><button data-dismiss><i data-lucide="arrow-left"></i>返回</button><a id="save-photo" class="primary" download><i data-lucide="download"></i>保存照片</a></div>
+</dialog>
+<dialog id="chase-result" aria-label="追逐挑战结果">
+  <div class="dialog-head"><h2 id="chase-title"></h2><button data-dismiss aria-label="关闭挑战"><i data-lucide="x"></i></button></div>
+  <p id="chase-record"></p>
+  <div class="photo-actions"><button data-dismiss>继续漫游</button><button id="again" class="primary"><i data-lucide="rotate-ccw"></i>再来一次</button></div>
+</dialog>
+<dialog id="map-panel" aria-label="校区平面图">
+  <div class="dialog-head"><h2 id="map-title"></h2><button data-dismiss aria-label="关闭平面图"><i data-lucide="x"></i></button></div>
+  <canvas id="minimap-expanded"></canvas>
+  <div id="map-zoom" class="tool"><button id="plan-in" title="放大地图" aria-label="放大地图"><i data-lucide="plus"></i></button><button id="plan-out" title="缩小地图" aria-label="缩小地图"><i data-lucide="minus"></i></button><button id="plan-fit" title="完整地图" aria-label="完整地图"><i data-lucide="scan"></i></button></div>
+  <div class="legend"><span>建筑</span><span>水系</span><span>运动场</span><span>地标</span><span>道路</span><span id="route-key" hidden>小白龙</span><small>方位示意</small></div>
+</dialog>
+<dialog id="library-guide" class="media" aria-label="图书馆楼层导览">
+  <div class="dialog-head"><div><h2 id="library-title">图书馆 · 楼层导览</h2><small id="library-note"></small></div><button data-dismiss aria-label="关闭楼层导览"><i data-lucide="x"></i></button></div>
+  <nav id="library-floors" aria-label="选择图书馆楼层"></nav>
+  <div class="floor-body">
+    <div class="floor-drawing">
+      <canvas id="library-plan" width="1100" height="820" role="img" aria-label="图书馆平面图"></canvas>
+      <div class="floor-key"><span><i data-lucide="navigation-2"></i>当前位置</span><span>家具与分区为示意</span></div>
+    </div>
+    <section class="floor-directory">
+      <div class="floor-tools"><h3>本层分区</h3><button id="library-compare" title="本层白模与材质对照" aria-haspopup="dialog"><i data-lucide="columns-2"></i>渲染对照</button></div>
+      <nav id="library-zones" aria-label="楼层分区"></nav>
+      <p id="library-status" role="status"></p>
+      <a id="library-source" target="_blank" rel="noopener noreferrer">校图书馆 · 馆藏布局<i data-lucide="arrow-up-right"></i></a>
+    </section>
+  </div>
+</dialog>
+<dialog id="field-dialog" class="media" aria-label="明向实拍档案">
+  <div class="dialog-head"><div><h2>实拍档案</h2><small id="field-count"></small></div><button data-dismiss aria-label="关闭实拍"><i data-lucide="x"></i></button></div>
+  <section class="viewer">
+    <div class="media-main">
+      <div class="image-box"><span class="unavailable" hidden>这张实拍暂时无法读取</span><img id="field-photo" alt=""><span class="image-label" id="field-time"></span><button id="enlarge" aria-label="放大实拍" title="放大实拍"><i data-lucide="scan"></i></button></div>
+      <div class="media-notes"><div><h3 id="field-title"></h3><p id="field-note"></p></div><button id="field-locate" class="primary"><i data-lucide="locate-fixed"></i>定位机位</button></div>
+    </div>
+    <div class="image-list scroll" id="field-grid"></div>
+  </section>
+</dialog>
+<dialog id="comparison" class="media" aria-label="白模与材质渲染对照">
+  <div class="dialog-head"><div><h2 id="compare-title">渲染对照</h2><small>Blender Cycles</small></div><button data-dismiss aria-label="关闭渲染对照"><i data-lucide="x"></i></button></div>
+  <section class="viewer">
+    <div class="media-main">
+      <div id="split" class="image-box">
+        <img id="after" alt="材质版"><img id="before" alt="精细白模">
+        <span class="image-label">白模</span><span class="image-label right">材质</span>
+        <div id="grip"><i data-lucide="chevrons-left-right"></i></div>
+        <input id="splitter" type="range" min="0" max="100" value="40" aria-label="白模与材质分界">
+      </div>
+      <div class="media-notes"><div><h3 id="comp-label"></h3><div class="raw"><a id="raw-clay" target="_blank" rel="noopener">白模原图<i data-lucide="arrow-up-right"></i></a><a id="raw-color" target="_blank" rel="noopener">材质原图<i data-lucide="arrow-up-right"></i></a></div></div>
+        <button id="comparison-locate" class="primary"><i data-lucide="locate-fixed"></i>定位机位</button>
+      </div>
+    </div>
+    <div class="image-list scroll" id="comparison-list"></div>
+  </section>
+</dialog>
+<dialog id="guide" aria-label="数据来源">
+  <div class="dialog-head"><h2>校园空间档案</h2><button data-dismiss aria-label="关闭资料"><i data-lucide="x"></i></button></div>
+  <article><h3 id="info-title"></h3><p id="info-address"></p><p>校区轮廓与地标参照学校导览、校园影像及明向实拍绘制。建筑尺度与方位为估算，天气和日照为视觉模拟。</p><p id="info-field"></p><p>两馆十层楼层分区参照校图书馆公开的馆藏布局图，门、楼高、家具和室内比例为估计。教学空间和会堂按功能布置，尚缺室内测绘与实拍校准。小白龙参考明向实车照片，行驶路线、迎西车辆及人物均为模拟。</p>
+    <h3>公开来源</h3><div id="ref-list"></div>
+  </article>
+</dialog>
+<dialog id="review" aria-labelledby="review-title">
+  <header class="ri-head">
+    <div class="ri-title-icon"><i data-lucide="book-open"></i></div>
+    <h2 id="review-title">期末复习</h2><span class="ri-version">v1.1</span>
+    <button type="button" data-dismiss title="关闭" aria-label="关闭期末复习"><i data-lucide="x"></i></button>
+  </header>
+  <nav class="ri-tabs" aria-label="复习资料">
+    <button type="button" id="ri-add-tab" aria-pressed="true" aria-controls="ri-form">导入资料</button>
+    <button type="button" id="ri-list-tab" aria-pressed="false" aria-controls="ri-library">本机资料<span id="ri-count"></span></button>
+  </nav>
+  <div id="ri-body" class="scroll">
+    <form id="ri-form" autocomplete="off">
+      <div class="ri-fields">
+        <label>年级<select id="ri-grade" required>
+          <option value="" disabled selected>请选择年级</option>
+          <option>不限年级</option><option>大一</option><option>大二</option><option>大三</option><option>大四</option><option>大五</option>
+          <option>研一</option><option>研二</option><option>研三</option><option>博士</option><option value="custom">自定义年级</option>
+        </select></label>
+        <label>专业 <small>选填</small><input type="text" id="ri-major" maxlength="100" placeholder="留空适用于所有专业"></label>
+        <label class="ri-wide" id="ri-custom-row" hidden>自定义年级<input type="text" id="ri-custom" maxlength="60" placeholder="填写年级或入学年份"></label>
+        <label>课程名称<input type="text" id="ri-course" maxlength="120" required placeholder="填写课程名称"></label>
+        <label>学期或班级 <small>选填</small><input type="text" id="ri-term" maxlength="100" placeholder="填写学期或班级"></label>
+      </div>
+      <input type="file" id="ri-input" multiple hidden aria-label="选择复习文件">
+      <button type="button" id="ri-drop">
+        <i data-lucide="folder-up"></i>
+        <strong>选择文件<span>，或拖到这里</span></strong>
+        <small>支持 PDF、Word、PPT、Excel、图片和文本，可多选</small>
+      </button>
+      <div id="ri-queue" hidden>
+        <div class="ri-row"><b id="ri-summary"></b><button type="button" id="ri-clear">清空选择</button></div>
+        <ul id="ri-files"></ul>
+      </div>
+    </form>
+    <section id="ri-library" hidden aria-label="已导入的本机资料">
+      <label id="ri-find" hidden><i data-lucide="search"></i><input type="search" id="ri-query" aria-label="查找本机资料" placeholder="搜索课程、文件名、年级、专业或班级"></label>
+      <div id="ri-stored"></div>
+    </section>
+    <p id="ri-status" role="status" hidden></p>
+    <p id="ri-error" role="alert" hidden></p>
+  </div>
+  <footer class="ri-foot">
+    <p><i data-lucide="lock-keyhole"></i>仅保存在当前浏览器，不上传或公开。</p>
+    <div><button type="button" id="ri-cancel" data-dismiss>取消</button>
+    <button type="submit" form="ri-form" id="ri-save" disabled>确认导入</button></div>
+  </footer>
+</dialog>
+</body>
+</html>
