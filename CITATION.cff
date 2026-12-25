@@ -5,7 +5,6 @@ type: software
 authors:
   - name: "仇知若渴"
     alias: "Qiu Zhiruoke"
-repository-code: "https://github.com/REPLACE_WITH_YOUR_USERNAME/tyut-twin-campus"
 abstract: >-
   面向太原理工大学明向校区和迎西校区的 Three.js 交互式校园数字孪生项目。
 keywords:

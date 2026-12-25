@@ -6,6 +6,13 @@
 </p>
 
 <p align="center">
+  <a href="https://www.qiuzhiruoke.click/"><img src="https://img.shields.io/badge/在线体验-网站入口-1677c8?style=flat-square" alt="在线体验"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f8f55?style=flat-square" alt="MIT License"></a>
+  <a href="https://threejs.org/"><img src="https://img.shields.io/badge/3D-Three.js-111111?style=flat-square" alt="Three.js"></a>
+  <img src="https://img.shields.io/badge/版本-v1.1-7654b8?style=flat-square" alt="v1.1">
+</p>
+
+<p align="center">
   <img src="site/web/views/mx-湖畔总览-color.webp" alt="明向校区湖畔总览" width="49%">
   <img src="site/web/views/yx-清泽园总览-color.webp" alt="迎西校区清泽园总览" width="49%">
 </p>
@@ -21,12 +28,12 @@
 
 ## 在线体验
 
-- 正式网站：[www.qiuzhiruoke.click](https://www.qiuzhiruoke.click/)
+- 线上体验：[www.qiuzhiruoke.click](https://www.qiuzhiruoke.click/)
 - 明向校区：打开网站后选择「明向校区」
 - 迎西校区：打开网站后选择「迎西校区」
 - 项目署名：《仇知若渴》
 
-线上网站由独立发布包提供。这个仓库是协作源码与可复现资源的整理版，网站部署时使用构建完成的静态产物。
+**版本提示**：GitHub 仓库里的源码为 v1.1。线上体验页与仓库更新不同步，发布 v1.1 前，线上可能还没有「期末复习」入口。线上网站由独立的完整发布包部署，这个仓库用于源码协作、场景维护和版本管理。
 
 ## 项目亮点
 
@@ -76,7 +83,7 @@
 python -X utf8 tools/serve.py --open
 ```
 
-也可以在 Windows 上双击 [打开校园.cmd](打开校园.cmd)。网页只监听本机回环地址，不会自动公开你的电脑。
+首次克隆后，如需获取 Blender 工程、渲染资源等 Git LFS 文件，请先安装 Git LFS，再运行 `git lfs install`。也可以在 Windows 上双击 [打开校园.cmd](打开校园.cmd)。网页只监听本机回环地址，不会自动公开你的电脑。
 
 默认地址是：
 
@@ -137,6 +144,8 @@ v1.1 只提供一个空白的资料导入窗口，不预置题库和课程内容
 
 欢迎提交新的道路校核、建筑位置、实拍选帧、模型修正和网页功能。
 
+协作者克隆仓库后需安装 [Git LFS](https://git-lfs.com/) 并执行 `git lfs install`，以下载大文件。若只需查看网页，可以先本机运行服务，再按场景需要获取所需模型文件。
+
 1. Fork 本仓库并创建分支
 2. 在本机运行网页，确认修改前后效果
 3. 运行与改动相关的检查
@@ -156,8 +165,7 @@ refactor: simplify scene loader
 
 ## 许可证
 
-- 网页代码、建模脚本和工具代码采用 [MIT License](LICENSE)。
-- 校园模型、渲染图、实拍照片和其他视觉素材的授权范围，见 [ASSETS-LICENSE.md](ASSETS-LICENSE.md)。
+- 项目作者原创的代码、Blender 工程、模型和选帧采用 [MIT License](LICENSE)，细节与素材边界见 [ASSETS-LICENSE.md](ASSETS-LICENSE.md)。
 - `site/web/vendor/` 中的 Three.js 与 Lucide 保留各自上游许可证，详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
 ## 致谢

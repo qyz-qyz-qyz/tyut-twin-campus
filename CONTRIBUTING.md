@@ -39,6 +39,8 @@
 
 根据改动范围选择必要检查：
 
+仓库使用 Git LFS 管理 Blender 工程和部分图片、场景二进制资源。首次克隆后安装 Git LFS 并运行 `git lfs install`。
+
 ```powershell
 python -X utf8 tools/check_deliverables.py
 python -X utf8 tools/verify_site.py
